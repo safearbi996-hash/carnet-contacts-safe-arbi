@@ -1,7 +1,11 @@
 # Carnet de contacts – Safe Arbi
 
 ## Présentation
+ feature/docs-conflict
 Application console en C (travail individuel) pour gérer et sauvegarder un carnet de contacts.
+
+Outil CLI en langage C pour la gestion complète d'un carnet de contacts
+ main
 
 ## Fonctionnalités
 - Ajouter un contact (nom, prénom, téléphone, e-mail).
