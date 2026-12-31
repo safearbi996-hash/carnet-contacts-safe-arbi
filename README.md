@@ -23,3 +23,14 @@ gcc -Wall -Wextra -std=c11 main.c contact.c -o carnet
 Exécuter ensuite `./carnet` (ou `carnet.exe` sous Windows).
 
 Remarque : le caractère `|` est réservé comme séparateur. Le programme gère jusqu'à 100 contacts.
+## Auteur du projet
+
+- Nom : Safe Arbi
+- Langage utilisé : C
+- Module : Git et GitHub
+
+## Objectif du projet
+
+Développer une application simple permettant
+d'ajouter, rechercher, modifier et supprimer
+des contacts.
